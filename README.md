@@ -27,3 +27,11 @@ pip install -r requirements.txt
 You also need **Postman**, **Git** and **Docker Desktop** — Lesson 02 shows how to install them.
 
 Private values (secret keys, passwords) go in a `.env` file, which is never uploaded (see `.gitignore`).
+
+---
+
+## License
+
+The course material is licensed under [CC BY-NC-SA 4.0](LICENSE). You may use, share and adapt it for learning and teaching, as long as you give credit, don't use it commercially, and share any changes under the same license. For commercial training or paid courses, please ask first.
+
+Made by [Praveen Roy](https://github.com/PraveenRoy04).

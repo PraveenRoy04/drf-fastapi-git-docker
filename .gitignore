@@ -19,3 +19,7 @@ staticfiles/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# local databases and caches
+*.sqlite3
+.pytest_cache/
